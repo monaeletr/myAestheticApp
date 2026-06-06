@@ -5,9 +5,9 @@ import { signOut } from "@/app/auth/actions";
 export function AppHeader() {
   return (
     <header className="topbar">
-      <Link href="/" className="brand" aria-label="Reading Shelf timeline">
+      <Link href="/" className="brand" aria-label="reminiscient timeline">
         <span className="brand-title">
-          <BookOpen size={18} aria-hidden="true" /> Reading Shelf
+          <BookOpen size={18} aria-hidden="true" /> reminiscient
         </span>
         <span className="brand-subtitle">Private archive</span>
       </Link>

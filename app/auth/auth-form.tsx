@@ -14,7 +14,7 @@ export function AuthForm() {
     <main className="page auth-card">
       <div className="brand" style={{ marginBottom: 24 }}>
         <BookOpen size={30} aria-hidden="true" />
-        <h1>Reading Shelf</h1>
+        <h1>reminiscient</h1>
         <p className="muted">Sign in to your private timeline.</p>
       </div>
 

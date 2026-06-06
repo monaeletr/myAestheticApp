@@ -45,7 +45,7 @@ export default async function TimelinePage() {
         <div className="page-header">
           <div>
             <p className="eyebrow">Timeline</p>
-            <h1>Your reading shelf</h1>
+            <h1>Your reminiscient timeline</h1>
           </div>
           <Link className="button button-primary" href="/books/new">
             <Plus size={16} aria-hidden="true" />
